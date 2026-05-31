@@ -1,0 +1,10 @@
+org.andengine-pngs-0 C:\ART-ASSETS\andengine_modern\build\generated\res\pngs\release
+org.andengine-resValues-1 C:\ART-ASSETS\andengine_modern\build\generated\res\resValues\release
+org.andengine-mergeReleaseResources-2 C:\ART-ASSETS\andengine_modern\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+org.andengine-mergeReleaseResources-3 C:\ART-ASSETS\andengine_modern\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+org.andengine-merged_res-4 C:\ART-ASSETS\andengine_modern\build\intermediates\merged_res\release
+org.andengine-main-5 C:\ART-ASSETS\andengine_modern\src\main\res
+org.andengine-release-6 C:\ART-ASSETS\andengine_modern\src\release\res
+org.andengine-lifecycle-runtime-2.3.1-7 C:\Users\angeldecente\.gradle\caches\transforms-3\551b752b2f8380ba29d759fdcc95bab3\transformed\lifecycle-runtime-2.3.1\res
+org.andengine-jetified-annotation-experimental-1.3.0-8 C:\Users\angeldecente\.gradle\caches\transforms-3\59e033973602d68d0227d649bdc18339\transformed\jetified-annotation-experimental-1.3.0\res
+org.andengine-core-1.12.0-9 C:\Users\angeldecente\.gradle\caches\transforms-3\740ae0ea3c31e6cd8edc9f94e7ba0f7e\transformed\core-1.12.0\res

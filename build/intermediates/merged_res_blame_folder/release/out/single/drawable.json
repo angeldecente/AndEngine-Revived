@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "org.andengine-merged_res-3:/drawable/notification_tile_bg.xml",
+        "source": "org.andengine-core-1.12.0-8:/drawable/notification_tile_bg.xml"
+    },
+    {
+        "merged": "org.andengine-merged_res-3:/drawable/notification_bg_low.xml",
+        "source": "org.andengine-core-1.12.0-8:/drawable/notification_bg_low.xml"
+    },
+    {
+        "merged": "org.andengine-merged_res-3:/drawable/notification_bg.xml",
+        "source": "org.andengine-core-1.12.0-8:/drawable/notification_bg.xml"
+    },
+    {
+        "merged": "org.andengine-merged_res-3:/drawable/notification_icon_background.xml",
+        "source": "org.andengine-core-1.12.0-8:/drawable/notification_icon_background.xml"
+    }
+]

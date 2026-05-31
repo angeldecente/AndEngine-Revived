@@ -1,0 +1,76 @@
+C:\ART-ASSETS\andengine_modern\src\main\java\org\andengine\engine\Engine.java:11: Error: Class requires API level 16 (current min is 14): android.view.Choreographer.FrameCallback [NewApi]
+public class Engine implements Choreographer.FrameCallback {
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\ART-ASSETS\andengine_modern\src\main\java\org\andengine\engine\Engine.java:28: Error: Call requires API level 16 (current min is 14): android.view.Choreographer#getInstance [NewApi]
+        mChoreographer = Choreographer.getInstance();
+                                       ~~~~~~~~~~~
+C:\ART-ASSETS\andengine_modern\src\main\java\org\andengine\engine\Engine.java:39: Error: Call requires API level 16 (current min is 14): android.view.Choreographer#postFrameCallback [NewApi]
+        mChoreographer.postFrameCallback(this);
+                       ~~~~~~~~~~~~~~~~~
+C:\ART-ASSETS\andengine_modern\src\main\java\org\andengine\engine\Engine.java:44: Error: Call requires API level 16 (current min is 14): android.view.Choreographer#removeFrameCallback [NewApi]
+        mChoreographer.removeFrameCallback(this);
+                       ~~~~~~~~~~~~~~~~~~~
+C:\ART-ASSETS\andengine_modern\src\main\java\org\andengine\engine\Engine.java:77: Error: Call requires API level 16 (current min is 14): android.view.Choreographer#postFrameCallback [NewApi]
+        mChoreographer.postFrameCallback(this);
+                       ~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NewApi":
+   This check scans through all the Android API calls in the application and
+   warns about any calls that are not available on all versions targeted by
+   this application (according to its minimum SDK attribute in the manifest).
+
+   If you really want to use this API and don't need to support older devices
+   just set the minSdkVersion in your build.gradle or AndroidManifest.xml
+   files.
+
+   If your code is deliberately accessing newer APIs, and you have ensured
+   (e.g. with conditional execution) that this code will only ever be called
+   on a supported platform, then you can annotate your class or method with
+   the @TargetApi annotation specifying the local minimum SDK to apply, such
+   as @TargetApi(11), such that this check considers 11 rather than your
+   manifest file's minimum SDK as the required API level.
+
+   If you are deliberately setting android: attributes in style definitions,
+   make sure you place this in a values-vNN folder in order to avoid running
+   into runtime conflicts on certain devices where manufacturers have added
+   custom attributes whose ids conflict with the new ones on later platforms.
+
+   Similarly, you can use tools:targetApi="11" in an XML file to indicate that
+   the element will only be inflated in an adequate context.
+
+C:\ART-ASSETS\andengine_modern\local.properties:1: Error: Windows file separators (\) and drive letter separators (':') must be escaped (\\) in property files; use C\:\\ART-ASSETS\\android_sdk [PropertyEscape]
+sdk.dir=C:\\ART-ASSETS\\android_sdk
+         ~
+
+   Explanation for issues of type "PropertyEscape":
+   All backslashes and colons in .property files must be escaped with a
+   backslash (). This means that when writing a Windows path, you must escape
+   the file separators, so the path MyFiles should be written as
+   key=\\My\\Files.
+
+C:\ART-ASSETS\andengine_modern\build.gradle:11: Warning: A newer version of com.android.tools.build:gradle than 8.2.0 is available: 9.2.1. (There is also a newer version of 8.2.𝑥 available, if upgrading to 9.2.1 is difficult: 8.2.2) [AndroidGradlePluginVersion]
+        classpath 'com.android.tools.build:gradle:8.2.0'
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "AndroidGradlePluginVersion":
+   This detector looks for usage of the Android Gradle Plugin where the
+   version you are using is not the current stable release. Using older
+   versions is fine, and there are cases where you deliberately want to stick
+   with an older version. However, you may simply not be aware that a more
+   recent version is available, and that is what this lint check helps find.
+
+C:\ART-ASSETS\andengine_modern\build.gradle:58: Warning: A newer version of androidx.annotation:annotation than 1.7.0 is available: 1.10.0 [GradleDependency]
+    implementation 'androidx.annotation:annotation:1.7.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\ART-ASSETS\andengine_modern\build.gradle:59: Warning: A newer version of androidx.core:core than 1.12.0 is available: 1.18.0 [GradleDependency]
+    implementation 'androidx.core:core:1.12.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+6 errors, 3 warnings

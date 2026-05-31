@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.2.0" type="conditional_incidents">
+
+    <incident
+        id="NewApi"
+        severity="error"
+        message="">
+        <fix-data minSdk="ffffffffffffe000" requiresApi="ffffffffffff8000"/>
+        <location
+            file="${:*debug*MAIN*sourceProvider*0*javaDir*0}/org/andengine/engine/Engine.java"
+            line="11"
+            column="32"
+            startOffset="339"
+            endLine="11"
+            endColumn="59"
+            endOffset="366"/>
+        <map>
+            <api-levels id="minSdk"
+                value="ffffffffffffe000"/>
+            <api-levels id="requiresApi"
+                value="ffffffffffff8000"/>
+            <entry
+                name="message"
+                string="Class requires API level 16 (current min is %1$s): `android.view.Choreographer.FrameCallback`"/>
+        </map>
+    </incident>
+
+    <incident
+        id="NewApi"
+        severity="error"
+        message="">
+        <fix-data minSdk="ffffffffffffe000" requiresApi="ffffffffffff8000"/>
+        <location
+            file="${:*debug*MAIN*sourceProvider*0*javaDir*0}/org/andengine/engine/Engine.java"
+            line="28"
+            column="40"
+            startOffset="955"
+            endLine="28"
+            endColumn="51"
+            endOffset="966"/>
+        <map>
+            <api-levels id="minSdk"
+                value="ffffffffffffe000"/>
+            <api-levels id="requiresApi"
+                value="ffffffffffff8000"/>
+            <entry
+                name="message"
+                string="Call requires API level 16 (current min is %1$s): `android.view.Choreographer#getInstance`"/>
+        </map>
+    </incident>
+
+    <incident
+        id="NewApi"
+        severity="error"
+        message="">
+        <fix-data minSdk="ffffffffffffe000" requiresApi="ffffffffffff8000"/>
+        <location
+            file="${:*debug*MAIN*sourceProvider*0*javaDir*0}/org/andengine/engine/Engine.java"
+            line="39"
+            column="24"
+            startOffset="1223"
+            endLine="39"
+            endColumn="41"
+            endOffset="1240"/>
+        <map>
+            <api-levels id="minSdk"
+                value="ffffffffffffe000"/>
+            <api-levels id="requiresApi"
+                value="ffffffffffff8000"/>
+            <entry
+                name="message"
+                string="Call requires API level 16 (current min is %1$s): `android.view.Choreographer#postFrameCallback`"/>
+        </map>
+    </incident>
+
+    <incident
+        id="NewApi"
+        severity="error"
+        message="">
+        <fix-data minSdk="ffffffffffffe000" requiresApi="ffffffffffff8000"/>
+        <location
+            file="${:*debug*MAIN*sourceProvider*0*javaDir*0}/org/andengine/engine/Engine.java"
+            line="44"
+            column="24"
+            startOffset="1329"
+            endLine="44"
+            endColumn="43"
+            endOffset="1348"/>
+        <map>
+            <api-levels id="minSdk"
+                value="ffffffffffffe000"/>
+            <api-levels id="requiresApi"
+                value="ffffffffffff8000"/>
+            <entry
+                name="message"
+                string="Call requires API level 16 (current min is %1$s): `android.view.Choreographer#removeFrameCallback`"/>
+        </map>
+    </incident>
+
+    <incident
+        id="NewApi"
+        severity="error"
+        message="">
+        <fix-data minSdk="ffffffffffffe000" requiresApi="ffffffffffff8000"/>
+        <location
+            file="${:*debug*MAIN*sourceProvider*0*javaDir*0}/org/andengine/engine/Engine.java"
+            line="77"
+            column="24"
+            startOffset="2360"
+            endLine="77"
+            endColumn="41"
+            endOffset="2377"/>
+        <map>
+            <api-levels id="minSdk"
+                value="ffffffffffffe000"/>
+            <api-levels id="requiresApi"
+                value="ffffffffffff8000"/>
+            <entry
+                name="message"
+                string="Call requires API level 16 (current min is %1$s): `android.view.Choreographer#postFrameCallback`"/>
+        </map>
+    </incident>
+
+</incidents>
